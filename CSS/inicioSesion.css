@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: #1a1a1a;
+  color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url('../MEDIA/patron.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.login {
+  display: flex;
+  width: 850px;
+  max-width: 95%;
+  background: #2c2c2c;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+  overflow: hidden;
+}
+
+.login__image-side {
+  flex: 1;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.login__image {
+  max-width: 80%;
+  height: auto;
+  border-radius: 12px;
+  filter: drop-shadow(0px 6px 12px rgba(0,0,0,0.3));
+}
+
+.login__form-side {
+  flex: 1.2;
+  padding: 50px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login__title {
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #f0f0f0;
+}
+
+.login__description {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 15px;
+  color: #b0b0b0;
+}
+
+.login__form {
+  width: 100%;
+}
+
+.login__input {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  background: #fff;
+  color: #1a1a1a;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+.login__input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.4);
+}
+
+.login__input::placeholder {
+  color: #2c2c2c;
+  opacity: 0.8;
+}
+
+.login__button {
+  width: 100%;
+  background: #e63946;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  transition: transform 0.2s ease, background 0.3s ease, color 0.3s ease;
+}
+
+.login__button:hover {
+  transform: translateY(-2px);
+  background: #fff;
+  color: #e63946;
+}
+
+.login__register-text {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 14px;
+  color: #b0b0b0;
+}
+
+.login__register-link {
+  color: #e63946;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.login__register-link:hover {
+  color: #fff;
+}

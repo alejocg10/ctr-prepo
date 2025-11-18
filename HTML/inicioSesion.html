@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inicio de Sesión</title>
+  <link rel="stylesheet" href="../CSS/inicioSesion.css" />
+</head>
+
+<body>
+  <div class="login">
+    <div class="login__image-side">
+      <img src="../MEDIA/logo b 1.png" alt="Logo Banner" class="login__image">
+    </div>
+
+    <div class="login__form-side">
+      <h1 class="login__title">Bienvenido</h1>
+      <p class="login__description">Ingresa tus credenciales para continuar</p>
+
+      <div class="login__form">
+        <input type="text" placeholder="Usuario" id="usuario" class="login__input" />
+        <input type="password" placeholder="Contraseña" id="clave" class="login__input" />
+        <button id="loginBtn" class="login__button">Ingresar</button>
+      </div>
+
+      <p class="login__register-text">
+        ¿No tienes cuenta?
+        <a href="../HTML/Registro.html" class="login__register-link">Regístrate aquí</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="../JS/inicioSesion.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registro</title>
+  <link rel="stylesheet" href="../CSS/registro.css" />
+</head>
+
+<body>
+  <div class="register">
+    
+    <div class="register__image-side">
+      <img src="../MEDIA/logo b 1.png" alt="Logo Banner" class="register__image">
+    </div>
+
+    <div class="register__form-side">
+      <h1 class="register__title">Crear Cuenta</h1>
+      <p class="register__description">Completa los siguientes campos para registrarte.</p>
+
+      <div class="register__form">
+        <input type="text" placeholder="Nombre Completo" id="nombre" class="register__input" />
+        <input type="text" placeholder="Usuario" id="usuario" class="register__input" />
+        <input type="email" placeholder="Correo Electrónico" id="correo" class="register__input" />
+        <input type="password" placeholder="Contraseña" id="clave" class="register__input" />
+        
+        <button id="registroBtn" class="register__button">Registrarse</button>
+      </div>
+
+      <p class="register__login-text">
+        ¿Ya tienes cuenta? 
+        <a href="../HTML/inicioSesion.html" class="register__login-link">Inicia sesión</a>
+      </p>
+    </div>
+
+  </div>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="../JS/registro.js"></script>
+
+</body>
+</html>
